@@ -1,0 +1,15 @@
+# 核心展示框架
+streamlit
+
+# 数据处理
+pandas
+numpy<2.0.0
+scikit-learn
+
+# 深度学习（建议指定 cpu 版本，云端没有 GPU，这样下载更快且不容易报错）
+torch
+torchvision
+
+# 绘图（增加 plotly，因为我们最终版代码用了这个库）
+matplotlib
+plotly
